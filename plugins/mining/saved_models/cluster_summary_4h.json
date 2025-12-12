@@ -1,0 +1,12 @@
+{
+  "total_rows": 10000,
+  "unique_clusters": 3,
+  "cluster_distribution": {
+    "Trung t\u00ednh 0": 9298,
+    "Nhi\u1ec5u (Noise)": 681,
+    "Gi\u1ea3m s\u00e2u": 21
+  },
+  "noise_count": 681,
+  "last_updated": "2025-12-12 04:51:02.907282",
+  "timeframe": "4h"
+}

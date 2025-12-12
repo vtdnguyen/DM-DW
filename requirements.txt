@@ -1,0 +1,37 @@
+# Core Airflow
+apache-airflow
+
+# Database connectors
+sqlalchemy
+psycopg2-binary
+# Data processing
+pandas
+numpy
+
+# API & HTTP
+requests
+
+
+# Data validation
+great-expectations  # Optional: for advanced data quality checks
+
+# Environment variables
+python-dotenv
+
+# Logging and monitoring
+prometheus-client # Optional: for metrics
+
+# Testing
+pytest
+pytest-cov
+
+# Code quality
+black
+flake8
+mypy
+
+scikit-learn
+xgboost
+joblib
+
+supabase

@@ -1,0 +1,41 @@
+{
+  "cluster_features": [
+    "log_return",
+    "volatility",
+    "ema_gap",
+    "rsi",
+    "macd",
+    "atr",
+    "volume_change",
+    "mfi",
+    "body",
+    "upper_wick",
+    "lower_wick"
+  ],
+  "cluster_labels": {
+    "0": {
+      "name": "Trung t\u00ednh 0",
+      "desc": "RSI: 52.7, Vol: 0.0315, Return: 0.0013",
+      "count": 2982,
+      "avg_rsi": 52.65783690517773,
+      "avg_vol": 0.03152355352179745,
+      "avg_return": 0.0012993283328973843
+    },
+    "1": {
+      "name": "Bi\u1ebfn \u0111\u1ed9ng",
+      "desc": "RSI: 41.1, Vol: 0.1285, Return: 0.0152",
+      "count": 19,
+      "avg_rsi": 41.06934025052632,
+      "avg_vol": 0.12848682412105267,
+      "avg_return": 0.01522694702105263
+    },
+    "-1": {
+      "name": "Nhi\u1ec5u (Noise)",
+      "desc": "Kh\u00f4ng r\u00f5 xu h\u01b0\u1edbng"
+    }
+  },
+  "n_clusters": 2,
+  "noise_count": 39,
+  "noise_ratio": 0.012828947368421053,
+  "last_trained": "2025-12-12 04:52:22.704195"
+}
